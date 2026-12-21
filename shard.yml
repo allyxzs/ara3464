@@ -1,0 +1,10 @@
+name: ara3464
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Seed Starting Care Coach — plans a gentle care routine for seed trays: sessions, minutes per plant and review time (ARA 3464, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3464:
+    main: src/main.cr
